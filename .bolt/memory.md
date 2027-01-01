@@ -2,29 +2,27 @@
 
 ## Product intent & audience
 
-- L'utente vuole un sito ecommerce che replichi un progetto GitHub: `https://github.com/istagni38-png/silhouette-studios.git`.
-- Il repository non è accessibile: GitHub restituisce 404 e il profilo `istagni38-png` non ha repository pubblici — probabilmente privato o vuoto. In attesa che l'utente lo renda pubblico o incollhi il codice.
-- Nome provvisorio del progetto: "Silhouette Studios".
-- Contenuto tipico atteso per un ecommerce: catalogo prodotti, schede prodotto, carrello, checkout.
-- Pubblico target non ancora specificato.
+- L'utente vuole un sito ecommerce chiamato "Silhouette Studios", referenziando il repository GitHub `istagni38-png/silhouette-studios` come modello da replicare.
+- Il repository ora è pubblico ma **non contiene codice**: solo readme, file dipendenze vuoto e memoria di progetto — nessun `src`, nessuna pagina. Sembra un'esportazione incompleta/rotta da Figma Make.
+- Contenuto tipico atteso per l'ecommerce: catalogo prodotti, schede prodotto, carrello, checkout.
+- Tipologia di prodotti e pubblico target non ancora specificati.
 
 ## Brand personality & voice
 
-- Da definire; dipenderà dal repository di riferimento (ora non visibile) e dai prodotti venduti.
+- Da definire; dipende dai prodotti che verranno dichiarati e, in futuro, da un riferimento visivo effettivo.
 
 ## Visual design & UX direction
 
-- Direzione visiva non definita; da allineare al sito di riferimento quando accessibile.
-- Per un ecommerce: pattern consolidati da considerare — griglia prodotti con filtri, pagina prodotto con galleria immagini, badge carrello, flusso checkout chiaro, design responsive mobile-first.
+- Nessun riferimento visivo disponibile (il repository non contiene design riproducibile).
+- Pattern ecommerce consolidati da considerare: griglia prodotti con filtri, pagina prodotto con galleria, badge carrello, flusso checkout chiaro, responsive mobile-first.
 
 ## Decisions, constraints & rationale
 
-- Costruzione bloccata sull'accesso al repository; alternativa proposta all'utente: procedere con un ecommerce completo già col nome "Silhouette Studios" da allineare poi al modello originale (nessuna risposta ancora).
-- Vincolo: non copiare materiale protetto da copyright se il riferimento è un sito esistente.
+- Nessun materiale protetto da copyright è presente nel repository, quindi il vincolo di non copiare design esistenti è oggi incontroverso.
+- Opzioni proposte all'utente: (1) rifare l'esportazione da Figma Make verificando che il repo contenga `src`; (2) incollare il codice in chat; (3) costruire da zero un ecommerce "Silhouette Studios" da adattare poi. Nessuna risposta ancora.
 
 ## Open questions & assumptions
 
-- L'utente renderà pubblico il repository o incollerà il codice? (bloccante)
-- Preferisce attendere o far partire subito l'ecommerce generico da adattare?
-- Che tipologia di prodotti venderà il negozio? Necessario per dati, categorie e copy.
-- Assunzione: la richiesta implica replica fedele di layout/design del progetto referenziato.
+- L'utente sceglierà una delle tre opzioni? (attualmente bloccante per la via 1–2)
+- Che prodotti venderà il negozio? Necessario per dati, categorie e copy.
+- Assunzione: la richiesta originale implicava replica fedele del progetto referenziato, oggi non possibile per assenza di codice.
