@@ -2,27 +2,29 @@
 
 ## Product intent & audience
 
-- L'utente vuole un sito ecommerce chiamato "Silhouette Studios", referenziando il repository GitHub `istagni38-png/silhouette-studios` come modello da replicare.
-- Il repository ora è pubblico ma **non contiene codice**: solo readme, file dipendenze vuoto e memoria di progetto — nessun `src`, nessuna pagina. Sembra un'esportazione incompleta/rotta da Figma Make.
-- Contenuto tipico atteso per l'ecommerce: catalogo prodotti, schede prodotto, carrello, checkout.
-- Tipologia di prodotti e pubblico target non ancora specificati.
+- Sito ecommerce "Silhouette Studios" dal repository GitHub `istagni38-png/silhouette-studios`, ora popolato e scaricato nel progetto (export funzionante da Figma Make).
+- È un negozio di abbigliamento denim: "Silhouette Studios — Pilot Denim Capsule & Atelier", capsule collection con capi (corset, obi, lace, velvet, zebra, wild), pagine prodotto, misure su misura, stile atelier.
+- Contenuto in italiano. Pubblico target non ancora esplicitato (presumibilmente cliente fashion/premium).
+- Il progetto originale è privo di carrello con pagamento reale e di pannello amministrazione prodotti: proposte all'utente come estensioni, nessuna conferma.
 
 ## Brand personality & voice
 
-- Da definire; dipende dai prodotti che verranno dichiarati e, in futuro, da un riferimento visivo effettivo.
+- Tono italiano, stile atelier/sartoriale dedicato al denim; personality da affinare con l'utente.
 
 ## Visual design & UX direction
 
-- Nessun riferimento visivo disponibile (il repository non contiene design riproducibile).
-- Pattern ecommerce consolidati da considerare: griglia prodotti con filtri, pagina prodotto con galleria, badge carrello, flusso checkout chiaro, responsive mobile-first.
+- Stack tecnico: React + Vite + Tailwind 4; cartella `public` con immagini dei prodotti incluse.
+- Stile atelier coerente col tema denim: da esplorare nel codice per dettagli di palette e tipografia prima di modifiche.
+- Pagine presenti: home e pagine prodotto con focus su misure su misura.
 
 ## Decisions, constraints & rationale
 
-- Nessun materiale protetto da copyright è presente nel repository, quindi il vincolo di non copiare design esistenti è oggi incontroverso.
-- Opzioni proposte all'utente: (1) rifare l'esportazione da Figma Make verificando che il repo contenga `src`; (2) incollare il codice in chat; (3) costruire da zero un ecommerce "Silhouette Studios" da adattare poi. Nessuna risposta ancora.
+- Il download del repo inizialmente falliva per limiti di GitHub; risolto scaricando i file via richiesta diretta bloccata al commit specifico indicato dall'utente (`25f2d9db...`). Il pin al commit è affidabile per future richieste.
+- Progetto spostato nella cartella principale, dipendenze installate, build verificata senza errori.
+- Nessun materiale protetto da copyright copiato: il codice proviene dal repo dell'utente stesso.
 
 ## Open questions & assumptions
 
-- L'utente sceglierà una delle tre opzioni? (attualmente bloccante per la via 1–2)
-- Che prodotti venderà il negozio? Necessario per dati, categorie e copy.
-- Assunzione: la richiesta originale implicava replica fedele del progetto referenziato, oggi non possibile per assenza di codice.
+- L'utente vorrà carrello con pagamento reale e/o pannello amministrazione prodotti?
+- Pubblico target e direzione di brand da confermare.
+- Assunzione: il commit pinnato è la versione di riferimento del progetto; futuri aggiornamenti potrebbero richiedere un nuovo pin.
