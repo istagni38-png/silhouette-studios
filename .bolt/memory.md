@@ -2,28 +2,29 @@
 
 ## Product intent & audience
 
-- L'utente vuole un sito web ecommerce che replichi un progetto incollato/referenziato da GitHub.
-- Il riferimento GitHub (link o codice) non è ancora pervenuto: impossibile knowing il modello esatto; in attesa che l'utente lo fornisca.
+- L'utente vuole un sito ecommerce che replichi un progetto GitHub: `https://github.com/istagni38-png/silhouette-studios.git`.
+- Il repository non è accessibile: GitHub restituisce 404 e il profilo `istagni38-png` non ha repository pubblici — probabilmente privato o vuoto. In attesa che l'utente lo renda pubblico o incollhi il codice.
+- Nome provvisorio del progetto: "Silhouette Studios".
 - Contenuto tipico atteso per un ecommerce: catalogo prodotti, schede prodotto, carrello, checkout.
 - Pubblico target non ancora specificato.
 
 ## Brand personality & voice
 
-- Da definire; dipenderà dal progetto GitHub di riferimento e dai prodotti che il negozio venderà.
+- Da definire; dipenderà dal repository di riferimento (ora non visibile) e dai prodotti venduti.
 
 ## Visual design & UX direction
 
-- Direzione visiva non ancora definita; da allineare al sito di riferimento una volta ricevuto il link/codice.
+- Direzione visiva non definita; da allineare al sito di riferimento quando accessibile.
 - Per un ecommerce: pattern consolidati da considerare — griglia prodotti con filtri, pagina prodotto con galleria immagini, badge carrello, flusso checkout chiaro, design responsive mobile-first.
 
 ## Decisions, constraints & rationale
 
-- Nessuna decisione tecnica o di design presa; la costruzione è bloccata sull'attesa del riferimento GitHub.
-- Proposta alternativa già avanzata all'utente: procedere con un ecommerce moderno e completo da adattare poi al modello di riferimento (nessuna risposta ancora).
+- Costruzione bloccata sull'accesso al repository; alternativa proposta all'utente: procedere con un ecommerce completo già col nome "Silhouette Studios" da allineare poi al modello originale (nessuna risposta ancora).
+- Vincolo: non copiare materiale protetto da copyright se il riferimento è un sito esistente.
 
 ## Open questions & assumptions
 
-- Qual è il link/il repository GitHub del sito da replicare? (bloccante)
-- L'utente preferisce attendere il riferimento o far partire subito un ecommerce generico da adattare?
+- L'utente renderà pubblico il repository o incollerà il codice? (bloccante)
+- Preferisce attendere o far partire subito l'ecommerce generico da adattare?
 - Che tipologia di prodotti venderà il negozio? Necessario per dati, categorie e copy.
-- Assunzione: il "uguale a" indica replica fedele di layout/design, ma il limite di copiare materiale protetto da copyright resta da chiarire se il riferimento è un sito esistente.
+- Assunzione: la richiesta implica replica fedele di layout/design del progetto referenziato.
