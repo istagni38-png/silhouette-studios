@@ -2,23 +2,28 @@
 
 ## Product intent & audience
 
-- Il progetto è appena iniziato: nessuna pagina, componente o configurazione esiste ancora; l'anteprima appare vuota.
-- L'utente non ha ancora specificato il tipo di app da costruire (sito vetrina, negozio, pannello di gestione, blog, ecc.). In attesa di una definizione dei requisiti.
+- L'utente vuole un sito web ecommerce che replichi un progetto incollato/referenziato da GitHub.
+- Il riferimento GitHub (link o codice) non è ancora pervenuto: impossibile knowing il modello esatto; in attesa che l'utente lo fornisca.
+- Contenuto tipico atteso per un ecommerce: catalogo prodotti, schede prodotto, carrello, checkout.
+- Pubblico target non ancora specificato.
 
 ## Brand personality & voice
 
-- Nessuna informazione ancora; da inferire una volta note natura e pubblico del progetto.
+- Da definire; dipenderà dal progetto GitHub di riferimento e dai prodotti che il negozio venderà.
 
 ## Visual design & UX direction
 
-- Nessuna scelta stilistica definita; valutare direzione visiva dopo che l'utente avrà descritto il prodotto.
+- Direzione visiva non ancora definita; da allineare al sito di riferimento una volta ricevuto il link/codice.
+- Per un ecommerce: pattern consolidati da considerare — griglia prodotti con filtri, pagina prodotto con galleria immagini, badge carrello, flusso checkout chiaro, design responsive mobile-first.
 
 ## Decisions, constraints & rationale
 
-- Nessuna decisione tecnica o di design presa finora; il primo passo concreto dipenderà dalla descrizione dell'app richiesta dall'utente.
+- Nessuna decisione tecnica o di design presa; la costruzione è bloccata sull'attesa del riferimento GitHub.
+- Proposta alternativa già avanzata all'utente: procedere con un ecommerce moderno e completo da adattare poi al modello di riferimento (nessuna risposta ancora).
 
 ## Open questions & assumptions
 
-- Che tipo di app vuole costruire l'utente? (in sospeso)
-- Pubblico target e piattaforma principale (desktop/mobile) non noti.
-- Assunzione: l'anteprima vuota è solo dovuta all'assenza di contenuto, non a un errore.
+- Qual è il link/il repository GitHub del sito da replicare? (bloccante)
+- L'utente preferisce attendere il riferimento o far partire subito un ecommerce generico da adattare?
+- Che tipologia di prodotti venderà il negozio? Necessario per dati, categorie e copy.
+- Assunzione: il "uguale a" indica replica fedele di layout/design, ma il limite di copiare materiale protetto da copyright resta da chiarire se il riferimento è un sito esistente.
